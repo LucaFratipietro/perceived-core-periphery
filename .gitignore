@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+.venv/
+.DS_Store
+# Raw survey responses stay out of the repo
+data/*
+!data/.gitkeep
