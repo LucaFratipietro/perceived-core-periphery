@@ -1,5 +1,7 @@
 #map {
-      width: 100%;
-      height: 520px;
-      border-radius: 12px;
-    }
+  width: min(100%, 680px);
+  aspect-ratio: 1 / 1;
+  height: auto;
+  margin-inline: auto;
+  border-radius: 12px;
+}
