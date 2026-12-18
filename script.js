@@ -20,7 +20,7 @@ map.setMinZoom(map.getBoundsZoom(montrealRegion));
 L.marker([45.5019, -73.5674]).addTo(map);
 
 //Fetch the GEOJSON file containing the boundaries of Montréal's boroughs and display them on the map.
-fetch("data/montreal_arrondissements.geojson")
+fetch("./montreal_arrondissements.geojson")
   .then((response) => {
     if (!response.ok) throw new Error(`Could not load boundaries: ${response.status}`);
     return response.json();
