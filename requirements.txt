@@ -3,3 +3,4 @@ shapely>=2.0
 rasterio
 matplotlib
 pyproj
+geopandas
