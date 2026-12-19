@@ -19,6 +19,12 @@ map.setMinZoom(map.getBoundsZoom(montrealRegion));
 
 L.marker([45.5019, -73.5674]).addTo(map);
 
+  //Add a tile layer to the map using OpenStreetMap tiles.
+  L.tileLayer("https://tile.openstreetmap.org/{z}/{x}/{y}.png", {
+  maxZoom: 19,
+  attribution: "&copy; OpenStreetMap contributors",
+}).addTo(map);
+
 //Fetch the GEOJSON file containing the boundaries of Montréal's boroughs and display them on the map.
 fetch("./montreal_arrondissements.geojson")
   .then((response) => {
@@ -40,7 +46,6 @@ fetch("./montreal_arrondissements.geojson")
     );
   })
   .catch((error) => console.error(error));
-
 
 const popup = L.popup();
 
